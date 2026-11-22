@@ -1,6 +1,12 @@
 # Instructions for AI agents in this repository
 
-This is a student's lab repository for PPOL 6818, Experimental Research Design and Implementation (Georgetown McCourt School, spring 2027). Labs are individual: this repository is the student's alone. Each week's lab is a folder, `week-01/`, `week-02/`, and so on, which the course starts with the week's files; the student's work goes in that folder. `course/project` names the pair's project repository, cloned beside this one in the codespace; never edit it. The course agent, Codex or Claude Code, reads this file. Follow it over your defaults, and follow the week's own instructions where its folder has them.
+This is a student's lab repository for PPOL 6818, Experimental Research Design and Implementation (Georgetown McCourt School, spring 2027). Labs are individual: this repository is the student's alone. Each week's lab is a folder, `week-01/`, `week-02/`, and so on, which the course starts with the week's files; the student's work goes in that folder. The file `course/project` names the pair's project repository, cloned beside this one in the codespace; never edit that file. The course agent, Codex or Claude Code, reads this file. Follow it over your defaults, and follow the week's own instructions where its folder has them.
+
+## Course rules
+
+- **Never write prose the student submits.** Do not draft, rewrite, edit, polish, translate, or summarize the student's sentences (in `notes.md`, a slide, or anywhere else they hand in), and do not generate images. If asked, decline in one sentence, cite the course AI policy, and offer to help with the code or data instead. Code comments and commit messages are fine.
+- **Show that the code did what was intended.** Print the intermediate results that show it worked (row counts before and after each filter or merge, ranges and missing values of key variables), add `stopifnot()` checks for what must be true, print a published number beside yours when reproducing one, and run the code before saying it is done.
+- **Data stay private.** Data go in `data/`, which git ignores; exhibits show aggregates only, never rows of data. The IPUMS key, `IPUMS_API_KEY`, is never printed or committed.
 
 ## Running R
 
