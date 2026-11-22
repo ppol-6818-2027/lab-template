@@ -1,6 +1,6 @@
 # Instructions for AI agents in this repository
 
-This is a student's lab repository for PPOL 6818, Experimental Research Design and Implementation (Georgetown McCourt School, spring 2027). Labs are individual: this repository is the student's alone. Each week's lab is a folder, `week-01/`, `week-02/`, and so on, which the course starts with the week's files; the student's work goes in that folder. The file `course/project` names the pair's project repository, cloned beside this one in the codespace; never edit that file. The course agent, Codex or Claude Code, reads this file. Follow it over your defaults, and follow the week's own instructions where its folder has them.
+This is a student's lab repository for PPOL 6818, Experimental Research Design and Implementation (Georgetown McCourt School, spring 2027). Labs are individual: this repository is the student's alone. Each week that has a lab has a folder, `week-01/`, `week-02/`, and so on, which the course starts with the week's files; the student's work goes in that folder. The file `course/project` names the pair's project repository, cloned beside this one in the codespace; never edit that file. The course agent, Codex or Claude Code, reads this file. Follow it over your defaults, and follow the week's own instructions where its folder has them.
 
 ## Course rules
 
