@@ -1,11 +1,11 @@
 # PPOL 6818: your lab repository
 
-This repository is yours alone, `lab-<your GitHub username>`, and holds every week's lab. Open it from the **Open the codespace** button on Canvas, in VS Code on your computer: one codespace holds this repository and, once pairs are formed, your pair's project repository beside it, both in the file list on the left.
+This repository is yours alone, `lab-<your GitHub username>`, and holds every week's lab. Open it with the **Launch codespace** button on the Canvas home page, in VS Code on your computer: one codespace holds this repository and, once pairs are formed, your pair's project repository beside it, both in the file list on the left.
 
 - `week-01/`, `week-02/`, ...: each week's lab. The course adds the week's starter files before class; you do your work in that folder.
-- `course/project`: the name of your pair's project repository. The course writes it; do not edit it.
+- `course/project`: the name of your pair's project repository. The course writes it; do not edit it. (It appears once pairs are formed.)
 
-A lab is done when you have committed your work in that week's folder and pushed it: in VS Code's **Source Control** view (the branch icon at the top of the left sidebar), find this repository, click **+** beside each file to stage it, write a short message, click **Commit**, then click **Sync Changes**. Or ask the course agent to commit and push it for you.
+A lab is done when you have committed your work in that week's folder and pushed it: in VS Code's **Source Control** view (the branch icon in the row of icons at the top of the left sidebar, or Ctrl+Shift+G), find this repository, click **+** beside each file to stage it, write a short message, click **Commit**, then click **Sync Changes**. Or ask the course agent to commit and push it for you. It must also meet what the week's page lists under "Your lab is complete when", before the next class starts.
 
 ## Week 1: your pitch
 
