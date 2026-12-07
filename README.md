@@ -11,4 +11,4 @@ A lab is done when you have committed your work in that week's folder and pushed
 
 1. Write your slide in `week-01/pitch.md`, in your own words, at most 60 words: a title, the policy, where it varies, your question, and one line about you. Fill in your name and GitHub username at the top.
 2. Optionally, ask the course agent (Claude Code or Codex, in the panel on the right) to draw one figure from data with R code (`week-01/figure.R`) into `week-01/pitch.png`. The agent formats and draws; it does not write or edit your words.
-3. Commit `week-01/pitch.md` (and `week-01/pitch.png`) and push by 8:00pm on January 20: then the course checks every slide and combines them into the class deck for the talks at 8:10.
+3. Commit `week-01/pitch.md` (and, if you drew a figure, `week-01/figure.R` and `week-01/pitch.png`) and push by 8:00pm on January 20: then the course checks every slide and combines them into the class deck for the talks at 8:10.
