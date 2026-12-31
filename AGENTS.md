@@ -14,4 +14,4 @@ Run every piece of R code in the student's R console, the R terminal in VS Code,
 
 ## Submitting
 
-The student commits each week's folder and pushes it, from VS Code's Source Control view or by asking you to (commit only that week's files, with a short message, then push); a lab counts as done once its work is pushed, before the next class starts, and meets what the week's page lists under "Your lab is complete when". Data downloaded for a lab goes in `data/`, which git ignores.
+The course commits and pushes this repository for the student every five minutes while the codespace is on, as `Automatic save`, so neither of you needs to commit or push; a commit you are asked to make is fine and goes to GitHub at the next save. A lab counts as done once its work is on GitHub, before the next class starts, and meets what the week's page lists under "Your lab is complete when". Data downloaded for a lab goes in `data/`, which git ignores.
