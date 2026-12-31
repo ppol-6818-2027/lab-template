@@ -5,7 +5,7 @@ This repository is yours alone, `lab-<your GitHub username>`, and holds every we
 - `week-01/`, `week-02/`, ...: each week's lab. The course adds the week's starter files before class; you do your work in that folder.
 - `course/project`: the name of your pair's project repository. The course writes it; do not edit it. (It appears once pairs are formed.)
 
-A lab is done when your work in that week's folder is on GitHub. Your work is saved to GitHub for you every five minutes while your codespace is on; to check that it arrived, open this repository's page on GitHub and see that the latest commit, named `Automatic save`, is from after your last change. It must also meet what the week's page lists under "Your lab is complete when", before the next class starts. Nothing is submitted on Canvas: the course reads this repository after the deadline and marks the week's lab assignment complete from it.
+A lab is done when your work in that week's folder is on GitHub. Your work is saved to GitHub for you every five minutes while your codespace is on; to check that it arrived, open this repository's page on GitHub and see that the latest commit, whose name starts with `Automatic save`, is from after your last change. It must also meet what the week's page lists under "Your lab is complete when", before the next class starts. Nothing is submitted on Canvas: the course reads this repository after the deadline and marks the week's lab assignment complete from it.
 
 ## Week 1: your pitch
 
